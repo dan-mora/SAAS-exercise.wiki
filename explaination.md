@@ -13,7 +13,7 @@ This application uses Node.js with Express to create a web server that accepts i
 ### Environment Variables
 - **Development:** Uses `.env` file with `PORT=3000`
 - **Production:** GAE sets `PORT` automatically (usually 8080)
-- Code uses: `process.env.PORT || 8080` for flexibility
+- Code uses: `process.env.PORT || 8080` for flexibility if host has dynamic ports, such as GAE
 
 ### GET `/`
 Serves the main upload form (`public/index.html`) to users.
