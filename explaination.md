@@ -10,7 +10,7 @@ This application uses Node.js with Express to create a web server that accepts i
 - **Multer:** Processes multipart/form-data file uploads
 - **Google Vision API:** Analyzes images for label detection
 
-## Environment Variables
+### Environment Variables
 - **Development:** Uses `.env` file with `PORT=3000`
 - **Production:** GAE sets `PORT` automatically (usually 8080)
 - Code uses: `process.env.PORT || 8080` for flexibility
